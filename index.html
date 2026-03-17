@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplement Stack サポート</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #fff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        header h1 {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        header nav {
+            margin-left: auto;
+        }
+
+        header nav a {
+            color: #0071e3;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 24px 40px;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #6e6e73;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 0 24px 60px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 28px;
+            flex: 1 1 300px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #6e6e73;
+        }
+
+        .faq {
+            max-width: 720px;
+            margin: 0 auto 60px;
+            padding: 0 24px;
+        }
+
+        .faq h2 {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .faq-item {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin-bottom: 12px;
+        }
+
+        .faq-item h4 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .faq-item p {
+            font-size: 15px;
+            color: #6e6e73;
+        }
+
+        .contact {
+            max-width: 720px;
+            margin: 0 auto 60px;
+            padding: 0 24px;
+        }
+
+        .contact h2 {
+            font-size: 26px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .contact-box {
+            background: #fff;
+            border-radius: 12px;
+            padding: 24px;
+        }
+
+        .contact-box p {
+            font-size: 15px;
+            color: #6e6e73;
+            margin-bottom: 12px;
+        }
+
+        .contact-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .contact-box a {
+            color: #0071e3;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            font-size: 13px;
+            color: #6e6e73;
+            border-top: 1px solid #e0e0e0;
+            background: #fff;
+        }
+
+        footer a {
+            color: #0071e3;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>💊 Supplement Stack</h1>
+        <nav>
+            <a href="privacy.html">プライバシーポリシー</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>サポート</h2>
+        <p>Supplement Stack に関するよくある質問と使い方のガイドです。</p>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>💊 サプリメント管理</h3>
+            <p>46種類以上のサプリメント情報を収録。摂取量・タイミング・効果を一覧で確認できます。</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ 相互作用チェック</h3>
+            <p>サプリメント同士の相乗効果・拮抗作用・タイミングの注意点を自動で検出します。</p>
+        </div>
+
+        <div class="card">
+            <h3>⏰ 摂取スケジュール</h3>
+            <p>朝・昼・夜・就寝前の最適なタイミングに分けて、摂取スケジュールを自動生成します。</p>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ 臓器負荷モニタリング</h3>
+            <p>肝臓・腎臓・胃への負荷を監視し、安全なサプリメントスタックの構築をサポートします。</p>
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2>よくある質問</h2>
+
+        <div class="faq-item">
+            <h4>データはどこに保存されますか？</h4>
+            <p>すべてのデータはお使いのデバイス内にのみ保存されます。外部サーバーへの送信は一切行いません。</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>サプリメントの選択を変更するには？</h4>
+            <p>サプリメント一覧画面から、いつでもサプリメントの追加・削除ができます。変更すると相互作用やスケジュールが自動で更新されます。</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>相互作用の情報はどこから来ていますか？</h4>
+            <p>科学的な文献やサプリメントの一般的な相互作用データに基づいています。ただし、個別の健康状態に関するアドバイスは、必ず医師や薬剤師にご相談ください。</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>通知が届きません</h4>
+            <p>端末の「設定」>「通知」から Supplement Stack の通知が許可されているかご確認ください。また、アプリ内でスケジュール通知がオンになっているかもご確認ください。</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>臓器負荷の警告が出ましたが、大丈夫ですか？</h4>
+            <p>臓器負荷の表示は一般的な目安です。警告が出た場合は、摂取しているサプリメントの組み合わせを見直すことをおすすめします。具体的な健康への影響については医師にご相談ください。</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>アプリの情報は医師のアドバイスの代わりになりますか？</h4>
+            <p>いいえ。アプリに表示される情報は一般的な参考情報であり、医療上の判断を行うものではありません。サプリメントの摂取については、かかりつけの医師や薬剤師にご相談ください。</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>お問い合わせ</h2>
+        <div class="contact-box">
+            <p>Supplement Stack に関するご質問・ご要望・不具合のご報告は、下記の GitHub Issues ページからお気軽にお問い合わせください。</p>
+            <p>📝 <a href="https://github.com/sugar-penguin-lullaby/supplement-stack-support/issues">お問い合わせはこちら（GitHub Issues）</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Supplement Stack  |  <a href="privacy.html">プライバシーポリシー</a></p>
+    </footer>
+</body>
+</html>
